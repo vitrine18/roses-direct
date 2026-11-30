@@ -1,0 +1,2793 @@
+
+/* =========================================================
+   FARM DIRECT ROSES
+   VALENTINE'S 2027 — EDITORIAL CAMPAIGN
+   ========================================================= */
+
+
+/* =========================================================
+   01 — CAMPAIGN TOKENS
+========================================================= */
+
+.fd-valentines-page {
+
+    --val-burgundy: #421F29;
+    --val-burgundy-dark: #29151C;
+    --val-red: #A74448;
+    --val-rose: #C38B83;
+
+    --val-ivory: #F8F5EF;
+    --val-cream: #EFE9DF;
+    --val-white: #FFFFFF;
+
+    --val-text: #302B29;
+    --val-muted: #77716C;
+    --val-border: rgba(48, 43, 41, 0.14);
+
+    --val-display: var(--fd-font-display);
+    --val-body: var(--fd-font-body);
+
+    background: var(--val-ivory);
+    color: var(--val-text);
+
+    font-family: var(--val-body);
+
+    overflow: hidden;
+}
+
+
+.fd-val-main {
+    width: 100%;
+}
+
+
+.fd-val-container {
+
+    width: 100%;
+
+    max-width: 1240px;
+
+    margin: 0 auto;
+
+    padding-left: 32px;
+    padding-right: 32px;
+
+}
+
+
+.fd-val-main img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.fd-val-main h1,
+.fd-val-main h2,
+.fd-val-main h3,
+.fd-val-main p {
+
+    margin-top: 0;
+
+}
+
+
+.fd-val-main a {
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   02 — CAMPAIGN TYPOGRAPHY
+========================================================= */
+
+.fd-val-eyebrow {
+
+    display: block;
+
+    font-family: var(--val-body);
+
+    font-size: 0.67rem;
+
+    font-weight: 600;
+
+    letter-spacing: 0.19em;
+
+    line-height: 1.5;
+
+    text-transform: uppercase;
+
+    color: var(--val-red);
+
+}
+
+
+.fd-val-light {
+    color: rgba(255,255,255,0.78);
+}
+
+
+.fd-val-editorial-number {
+
+    display: block;
+
+    margin-top: 38px;
+
+    font-family: var(--val-display);
+
+    font-size: 4.2rem;
+
+    font-style: italic;
+
+    line-height: 0.9;
+
+    color: var(--val-rose);
+
+}
+
+
+.fd-val-main h2 {
+
+    font-family: var(--val-display);
+
+    font-size: clamp(3.4rem, 5.6vw, 5.8rem);
+
+    font-weight: 400;
+
+    line-height: 0.95;
+
+    letter-spacing: -0.045em;
+
+    color: var(--val-text);
+
+}
+
+
+.fd-val-main h2 em {
+
+    display: block;
+
+    font-weight: 400;
+
+    color: var(--val-red);
+
+}
+
+
+.fd-val-main p {
+
+    font-size: 0.96rem;
+
+    line-height: 1.85;
+
+    color: var(--val-muted);
+
+}
+
+
+/* =========================================================
+   03 — BUTTONS
+========================================================= */
+
+.fd-val-button {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    min-height: 55px;
+
+    padding: 15px 25px;
+
+    font-family: var(--val-body);
+
+    font-size: 0.78rem;
+
+    font-weight: 600;
+
+    letter-spacing: 0.025em;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+
+}
+
+
+.fd-val-button span {
+
+    font-size: 1.1rem;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.fd-val-button:hover span {
+    transform: translateX(5px);
+}
+
+
+.fd-val-button-light {
+
+    color: var(--val-burgundy-dark);
+
+    background: var(--val-ivory);
+
+}
+
+
+.fd-val-button-light:hover {
+
+    background: #FFFFFF;
+
+    color: var(--val-burgundy);
+
+    transform: translateY(-2px);
+
+}
+
+
+.fd-val-button-dark {
+
+    color: #FFFFFF;
+
+    background: var(--val-burgundy);
+
+}
+
+
+.fd-val-button-dark:hover {
+
+    color: #FFFFFF;
+
+    background: var(--val-red);
+
+    transform: translateY(-2px);
+
+}
+
+
+/* =========================================================
+   04 — HERO
+========================================================= */
+
+.fd-val-hero {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    min-height: 740px;
+
+    height: min(850px, 88vh);
+
+    background: var(--val-burgundy-dark);
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+}
+
+
+.fd-val-hero-image,
+.fd-val-hero-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+}
+
+
+.fd-val-hero-image img {
+
+    object-position: center 48%;
+
+    opacity: 0.82;
+
+}
+
+
+.fd-val-hero-overlay {
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(34, 14, 21, 0.88) 0%,
+            rgba(43, 19, 26, 0.72) 42%,
+            rgba(43, 19, 26, 0.12) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(28, 12, 18, 0.48),
+            transparent 40%
+        );
+
+}
+
+
+.fd-val-hero-content {
+
+    position: relative;
+
+    padding-top: 75px;
+    padding-bottom: 80px;
+
+    color: #FFFFFF;
+
+}
+
+
+.fd-val-hero h1 {
+
+    max-width: 800px;
+
+    margin: 34px 0 0;
+
+    font-family: var(--val-display);
+
+    font-size: clamp(6rem, 12vw, 11.5rem);
+
+    font-weight: 400;
+
+    letter-spacing: -0.065em;
+
+    line-height: 0.76;
+
+    color: #FFFFFF;
+
+}
+
+
+.fd-val-hero h1 span {
+
+    display: block;
+
+    margin-top: 24px;
+
+    font-size: 0.65em;
+
+    font-style: italic;
+
+    font-weight: 300;
+
+    letter-spacing: -0.035em;
+
+    color: #E5B8AF;
+
+}
+
+
+.fd-val-hero-divider {
+
+    width: 75px;
+
+    height: 1px;
+
+    margin: 40px 0 25px;
+
+    background: rgba(255,255,255,0.55);
+
+}
+
+
+.fd-val-hero-subtitle {
+
+    margin-bottom: 12px;
+
+    font-family: var(--val-display);
+
+    font-size: clamp(1.9rem, 3vw, 2.8rem);
+
+    line-height: 1.1;
+
+    color: #FFFFFF !important;
+
+}
+
+
+.fd-val-hero-subtitle em {
+    color: #E5B8AF;
+}
+
+
+.fd-val-hero-description {
+
+    max-width: 490px;
+
+    margin-bottom: 32px;
+
+    font-size: 0.93rem !important;
+
+    color: rgba(255,255,255,0.79) !important;
+
+}
+
+
+.fd-val-hero-bottom {
+
+    position: absolute;
+
+    left: 32px;
+    right: 32px;
+    bottom: 24px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding-top: 16px;
+
+    border-top: 1px solid rgba(255,255,255,0.24);
+
+    font-size: 0.61rem;
+
+    letter-spacing: 0.17em;
+
+    color: rgba(255,255,255,0.75);
+
+}
+
+
+.fd-val-hero-index {
+
+    position: absolute;
+
+    right: 35px;
+    top: 50%;
+
+    writing-mode: vertical-rl;
+
+    font-size: 0.62rem;
+
+    letter-spacing: 0.18em;
+
+    color: rgba(255,255,255,0.72);
+
+}
+
+
+/* =========================================================
+   05 — INTRODUCTION
+========================================================= */
+
+.fd-val-intro {
+
+    padding: 125px 0 130px;
+
+    background: var(--val-ivory);
+
+}
+
+
+.fd-val-intro-grid {
+
+    display: grid;
+
+    grid-template-columns: 0.75fr 1.5fr;
+
+    gap: 100px;
+
+    align-items: start;
+
+}
+
+
+.fd-val-intro-content {
+
+    max-width: 790px;
+
+}
+
+
+.fd-val-intro-content h2 {
+
+    max-width: 740px;
+
+    margin: 20px 0 35px;
+
+}
+
+
+.fd-val-intro-content > p {
+
+    max-width: 620px;
+
+}
+
+
+.fd-val-intro-note {
+
+    margin-top: 35px;
+
+    padding-left: 22px;
+
+    border-left: 2px solid var(--val-rose);
+
+    font-family: var(--val-display);
+
+    font-size: 1.55rem !important;
+
+    font-style: italic;
+
+    color: var(--val-burgundy) !important;
+
+}
+
+
+/* =========================================================
+   06 — SEASONAL OFFERS
+========================================================= */
+
+.fd-val-offers {
+
+    padding: 120px 0 130px;
+
+    background: #EFEAE2;
+
+}
+
+
+.fd-val-section-heading {
+
+    max-width: 740px;
+
+    margin: 0 auto 75px;
+
+    text-align: center;
+
+}
+
+
+.fd-val-section-heading h2 {
+
+    margin: 22px 0;
+
+}
+
+
+.fd-val-section-heading > p {
+
+    max-width: 570px;
+
+    margin: 0 auto;
+
+}
+
+
+.fd-val-offer-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    align-items: stretch;
+
+}
+
+
+.fd-val-offer-card {
+
+    position: relative;
+
+    background: #FAF8F4;
+
+    border: 1px solid rgba(48,43,41,0.08);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+
+}
+
+
+.fd-val-offer-card:hover {
+
+    transform: translateY(-7px);
+
+    box-shadow: 0 25px 55px rgba(41,21,28,0.10);
+
+}
+
+
+.fd-val-offer-featured {
+
+    background: #FFFFFF;
+
+    border-color: rgba(167,68,72,0.28);
+
+}
+
+
+.fd-val-featured-label {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    z-index: 2;
+
+    padding: 12px;
+
+    background: var(--val-burgundy);
+
+    color: #FFFFFF;
+
+    font-size: 0.59rem;
+
+    font-weight: 600;
+
+    letter-spacing: 0.16em;
+
+    text-align: center;
+
+}
+
+
+.fd-val-card-image {
+
+    position: relative;
+
+    height: 290px;
+
+    overflow: hidden;
+
+}
+
+
+.fd-val-featured-label + .fd-val-card-image {
+    margin-top: 37px;
+}
+
+
+.fd-val-card-image img {
+
+    transition: transform 0.8s ease;
+
+}
+
+
+.fd-val-offer-card:hover .fd-val-card-image img {
+    transform: scale(1.045);
+}
+
+
+.fd-val-card-index {
+
+    position: absolute;
+
+    left: 18px;
+    bottom: 16px;
+
+    font-family: var(--val-display);
+
+    font-size: 3rem;
+
+    font-style: italic;
+
+    color: #FFFFFF;
+
+    text-shadow: 0 2px 15px rgba(0,0,0,0.3);
+
+}
+
+
+.fd-val-card-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    padding: 32px 27px 30px;
+
+}
+
+
+.fd-val-card-kicker {
+
+    font-size: 0.58rem;
+
+    font-weight: 600;
+
+    letter-spacing: 0.14em;
+
+    color: var(--val-red);
+
+}
+
+
+.fd-val-card-content h3 {
+
+    margin: 12px 0 5px;
+
+    font-family: var(--val-display);
+
+    font-size: 2.7rem;
+
+    font-weight: 500;
+
+    line-height: 1;
+
+    color: var(--val-burgundy);
+
+}
+
+
+.fd-val-stem-quantity {
+
+    margin: 13px 0 16px;
+
+    font-family: var(--val-display);
+
+    font-size: 3.4rem;
+
+    line-height: 1;
+
+    color: var(--val-text);
+
+}
+
+
+.fd-val-stem-quantity span {
+
+    font-family: var(--val-body);
+
+    font-size: 0.72rem;
+
+    font-weight: 500;
+
+    letter-spacing: 0.06em;
+
+    color: var(--val-muted);
+
+}
+
+
+.fd-val-card-content > p {
+
+    min-height: 105px;
+
+    margin-bottom: 22px;
+
+    font-size: 0.84rem;
+
+    line-height: 1.75;
+
+}
+
+
+.fd-val-card-divider {
+
+    height: 1px;
+
+    margin-bottom: 20px;
+
+    background: var(--val-border);
+
+}
+
+
+.fd-val-card-content ul {
+
+    display: grid;
+
+    gap: 12px;
+
+    margin: 0 0 30px;
+
+    padding: 0;
+
+    list-style: none;
+
+}
+
+
+.fd-val-card-content li {
+
+    position: relative;
+
+    padding-left: 18px;
+
+    font-size: 0.76rem;
+
+    line-height: 1.5;
+
+    color: var(--val-muted);
+
+}
+
+
+.fd-val-card-content li::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 7px;
+    left: 0;
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: var(--val-rose);
+
+}
+
+
+.fd-val-card-link {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: auto;
+
+    padding-top: 20px;
+
+    border-top: 1px solid var(--val-border);
+
+    font-size: 0.78rem;
+
+    font-weight: 600;
+
+    color: var(--val-burgundy);
+
+    transition: color 0.3s ease;
+
+}
+
+
+.fd-val-card-link:hover {
+    color: var(--val-red);
+}
+
+
+.fd-val-card-link span {
+
+    font-size: 1.2rem;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.fd-val-card-link:hover span {
+    transform: translateX(5px);
+}
+
+
+.fd-val-offers-note {
+
+    margin: 35px auto 0;
+
+    font-size: 0.72rem !important;
+
+    text-align: center;
+
+}
+
+
+/* =========================================================
+   07 — FLORAL PREPARATION
+========================================================= */
+
+.fd-val-preparation {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    min-height: 680px;
+
+    background: var(--val-burgundy-dark);
+
+}
+
+
+.fd-val-preparation-image {
+
+    min-height: 680px;
+
+    overflow: hidden;
+
+}
+
+
+.fd-val-preparation-image img {
+
+    object-position: center;
+
+}
+
+
+.fd-val-preparation-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    padding: 90px clamp(45px, 8vw, 120px);
+
+    color: #FFFFFF;
+
+}
+
+
+.fd-val-preparation-content h2 {
+
+    margin: 25px 0 22px;
+
+    color: #FFFFFF;
+
+}
+
+
+.fd-val-preparation-content h2 em {
+    color: #E5B8AF;
+}
+
+
+.fd-val-preparation-lead {
+
+    margin-bottom: 15px;
+
+    font-family: var(--val-display);
+
+    font-size: 1.75rem !important;
+
+    font-style: italic;
+
+    color: #E5B8AF !important;
+
+}
+
+
+.fd-val-preparation-content > p:not(.fd-val-preparation-lead) {
+
+    color: rgba(255,255,255,0.72);
+
+}
+
+
+.fd-val-preparation-list {
+
+    margin-top: 30px;
+
+    border-top: 1px solid rgba(255,255,255,0.18);
+
+}
+
+
+.fd-val-preparation-list > div {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 17px 0;
+
+    border-bottom: 1px solid rgba(255,255,255,0.18);
+
+}
+
+
+.fd-val-preparation-list span {
+
+    font-family: var(--val-display);
+
+    font-size: 1.5rem;
+
+    font-style: italic;
+
+    color: #D8A39C;
+
+}
+
+
+.fd-val-preparation-list p {
+
+    margin: 0;
+
+    font-size: 0.83rem;
+
+    color: #FFFFFF !important;
+
+}
+
+
+.fd-val-small-note {
+
+    margin-top: 24px;
+
+    font-size: 0.68rem !important;
+
+    line-height: 1.7 !important;
+
+    color: rgba(255,255,255,0.55) !important;
+
+}
+
+
+/* =========================================================
+   08 — STEM LENGTHS
+========================================================= */
+
+.fd-val-lengths {
+
+    padding: 125px 0 130px;
+
+    background: var(--val-ivory);
+
+}
+
+
+.fd-val-lengths-heading {
+
+    max-width: 760px;
+
+    margin: 0 auto 65px;
+
+    text-align: center;
+
+}
+
+
+.fd-val-lengths-heading h2 {
+    margin: 22px 0;
+}
+
+
+.fd-val-lengths-heading > p {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+
+.fd-val-length-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+
+}
+
+
+.fd-val-length-card {
+
+    min-height: 290px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 35px;
+
+    text-align: center;
+
+    border: 1px solid var(--val-border);
+
+    background: #FFFFFF;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+.fd-val-length-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 35px rgba(41,21,28,0.07);
+
+}
+
+
+.fd-val-length-main {
+
+    background: var(--val-burgundy);
+
+    border-color: var(--val-burgundy);
+
+}
+
+
+.fd-val-length-number {
+
+    font-family: var(--val-display);
+
+    font-size: 6.5rem;
+
+    line-height: 0.85;
+
+    color: var(--val-burgundy);
+
+}
+
+
+.fd-val-length-main .fd-val-length-number {
+    color: #FFFFFF;
+}
+
+
+.fd-val-length-unit {
+
+    margin-top: 10px;
+
+    font-size: 0.68rem;
+
+    font-weight: 600;
+
+    letter-spacing: 0.2em;
+
+    color: var(--val-red);
+
+}
+
+
+.fd-val-length-main .fd-val-length-unit {
+    color: #E5B8AF;
+}
+
+
+.fd-val-length-card p {
+
+    max-width: 220px;
+
+    margin: 20px 0 0;
+
+    font-size: 0.8rem;
+
+}
+
+
+.fd-val-length-main p {
+    color: rgba(255,255,255,0.75);
+}
+
+
+.fd-val-length-note {
+
+    margin: 28px auto 0;
+
+    text-align: center;
+
+    font-size: 0.73rem !important;
+
+}
+
+
+/* =========================================================
+   09 — CUSTOM SOURCING
+========================================================= */
+
+.fd-val-custom {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    background: #EEE7DD;
+
+}
+
+
+.fd-val-custom-image {
+
+    min-height: 720px;
+
+    overflow: hidden;
+
+}
+
+
+.fd-val-custom-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    padding: 95px clamp(45px, 8vw, 120px);
+
+}
+
+
+.fd-val-custom-content .fd-val-editorial-number {
+    margin-top: 32px;
+}
+
+
+.fd-val-custom-content h2 {
+
+    margin: 25px 0;
+
+}
+
+
+.fd-val-custom-content > p {
+
+    max-width: 500px;
+
+}
+
+
+.fd-val-custom-specs {
+
+    display: flex;
+
+    gap: 45px;
+
+    margin: 27px 0 35px;
+
+    padding: 24px 0;
+
+    border-top: 1px solid var(--val-border);
+
+    border-bottom: 1px solid var(--val-border);
+
+}
+
+
+.fd-val-custom-specs div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+}
+
+
+.fd-val-custom-specs strong {
+
+    font-family: var(--val-display);
+
+    font-size: 2rem;
+
+    font-weight: 500;
+
+    color: var(--val-burgundy);
+
+}
+
+
+.fd-val-custom-specs span {
+
+    font-size: 0.7rem;
+
+    color: var(--val-muted);
+
+}
+
+
+/* =========================================================
+   10 — DELIVERY
+========================================================= */
+
+.fd-val-delivery {
+
+    padding: 125px 0 130px;
+
+    background: #FAF8F3;
+
+}
+
+
+.fd-val-delivery-heading {
+
+    max-width: 850px;
+
+    margin: 0 auto 80px;
+
+    text-align: center;
+
+}
+
+
+.fd-val-delivery-heading h2 {
+    margin: 22px 0;
+}
+
+
+.fd-val-delivery-heading > p {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+
+.fd-val-delivery-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 28px;
+
+}
+
+
+.fd-val-delivery-step {
+
+    padding-top: 25px;
+
+    border-top: 1px solid var(--val-border);
+
+}
+
+
+.fd-val-delivery-step > span {
+
+    font-family: var(--val-display);
+
+    font-size: 2.7rem;
+
+    font-style: italic;
+
+    color: var(--val-rose);
+
+}
+
+
+.fd-val-delivery-step h3 {
+
+    margin: 22px 0 12px;
+
+    font-family: var(--val-display);
+
+    font-size: 1.8rem;
+
+    font-weight: 500;
+
+    color: var(--val-burgundy);
+
+}
+
+
+.fd-val-delivery-step p {
+
+    font-size: 0.8rem;
+
+    line-height: 1.8;
+
+}
+
+
+.fd-val-delivery-note {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+
+    margin-top: 70px;
+
+    padding: 27px 30px;
+
+    background: var(--val-cream);
+
+}
+
+
+.fd-val-delivery-note > span {
+
+    flex-shrink: 0;
+
+    font-size: 0.65rem;
+
+    font-weight: 600;
+
+    letter-spacing: 0.15em;
+
+    color: var(--val-burgundy);
+
+}
+
+
+.fd-val-delivery-note p {
+
+    margin: 0;
+
+    font-size: 0.78rem;
+
+}
+
+
+/* =========================================================
+   11 — FINAL CTA
+========================================================= */
+
+.fd-val-final {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 660px;
+
+    padding: 100px 25px;
+
+    text-align: center;
+
+    background: var(--val-burgundy-dark);
+
+    isolation: isolate;
+
+    overflow: hidden;
+
+}
+
+
+.fd-val-final-image,
+.fd-val-final-overlay {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: -1;
+
+}
+
+
+.fd-val-final-image img {
+
+    opacity: 0.38;
+
+    object-position: center 55%;
+
+}
+
+
+.fd-val-final-overlay {
+
+    background: rgba(39,17,24,0.62);
+
+}
+
+
+.fd-val-final-content {
+
+    max-width: 780px;
+
+    color: #FFFFFF;
+
+}
+
+
+.fd-val-final-content h2 {
+
+    margin: 28px 0;
+
+    color: #FFFFFF;
+
+    font-size: clamp(3.8rem, 7vw, 6.5rem);
+
+}
+
+
+.fd-val-final-content h2 em {
+    color: #E5B8AF;
+}
+
+
+.fd-val-final-content > p {
+
+    max-width: 570px;
+
+    margin: 0 auto 32px;
+
+    color: rgba(255,255,255,0.78);
+
+}
+
+
+.fd-val-final-signature {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-top: 85px;
+
+    font-size: 0.67rem;
+
+    font-weight: 600;
+
+    letter-spacing: 0.2em;
+
+    color: #FFFFFF;
+
+}
+
+
+.fd-val-final-signature span {
+
+    font-size: 0.58rem;
+
+    font-weight: 400;
+
+    color: rgba(255,255,255,0.62);
+
+}
+
+
+/* =========================================================
+   12 — RESPONSIVE TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .fd-val-offer-grid {
+        gap: 15px;
+    }
+
+    .fd-val-card-content {
+        padding: 26px 20px;
+    }
+
+    .fd-val-card-image {
+        height: 240px;
+    }
+
+    .fd-val-preparation-content,
+    .fd-val-custom-content {
+        padding: 65px 40px;
+    }
+
+    .fd-val-delivery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 45px;
+    }
+
+    .fd-val-intro-grid {
+        gap: 55px;
+    }
+
+}
+
+
+/* =========================================================
+   13 — RESPONSIVE MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+    .fd-val-container {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+
+    /* HERO */
+
+    .fd-val-hero {
+        height: 760px;
+        min-height: 650px;
+        max-height: 850px;
+    }
+
+    .fd-val-hero-image img {
+        object-position: 59% center;
+    }
+
+    .fd-val-hero-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(34,14,21,0.82),
+                rgba(34,14,21,0.35)
+            ),
+            linear-gradient(
+                0deg,
+                rgba(34,14,21,0.65),
+                transparent 80%
+            );
+    }
+
+    .fd-val-hero-content {
+        padding-top: 50px;
+        padding-bottom: 90px;
+    }
+
+    .fd-val-hero h1 {
+        margin-top: 30px;
+        font-size: clamp(5rem, 19vw, 7rem);
+    }
+
+    .fd-val-hero h1 span {
+        margin-top: 20px;
+    }
+
+    .fd-val-hero-divider {
+        margin: 35px 0 22px;
+    }
+
+    .fd-val-hero-subtitle {
+        font-size: 1.8rem;
+    }
+
+    .fd-val-hero-description {
+        max-width: 390px;
+        font-size: 0.84rem !important;
+    }
+
+    .fd-val-hero-bottom {
+        left: 22px;
+        right: 22px;
+        font-size: 0.5rem;
+        letter-spacing: 0.1em;
+    }
+
+    .fd-val-hero-index {
+        display: none;
+    }
+
+
+    /* INTRO */
+
+    .fd-val-intro {
+        padding: 85px 0;
+    }
+
+    .fd-val-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .fd-val-editorial-number {
+        margin-top: 18px;
+        font-size: 3rem;
+    }
+
+    .fd-val-main h2 {
+        font-size: clamp(3.2rem, 12vw, 4.5rem);
+    }
+
+
+    /* OFFERS */
+
+    .fd-val-offers {
+        padding: 85px 0;
+    }
+
+    .fd-val-section-heading {
+        margin-bottom: 48px;
+    }
+
+    .fd-val-offer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .fd-val-card-image {
+        height: 290px;
+    }
+
+    .fd-val-card-content {
+        padding: 30px 25px;
+    }
+
+    .fd-val-card-content > p {
+        min-height: auto;
+    }
+
+    .fd-val-offer-featured {
+        order: -1;
+    }
+
+
+    /* PREPARATION */
+
+    .fd-val-preparation {
+        grid-template-columns: 1fr;
+    }
+
+    .fd-val-preparation-image {
+        min-height: 400px;
+        height: 400px;
+    }
+
+    .fd-val-preparation-content {
+        padding: 75px 26px;
+    }
+
+
+    /* LENGTHS */
+
+    .fd-val-lengths {
+        padding: 85px 0;
+    }
+
+    .fd-val-lengths-heading {
+        margin-bottom: 42px;
+    }
+
+    .fd-val-length-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .fd-val-length-card {
+        min-height: 230px;
+    }
+
+    .fd-val-length-number {
+        font-size: 5.5rem;
+    }
+
+
+    /* CUSTOM */
+
+    .fd-val-custom {
+        grid-template-columns: 1fr;
+    }
+
+    .fd-val-custom-image {
+        min-height: 390px;
+        height: 390px;
+    }
+
+    .fd-val-custom-content {
+        padding: 75px 26px;
+    }
+
+    .fd-val-custom-specs {
+        gap: 35px;
+    }
+
+
+    /* DELIVERY */
+
+    .fd-val-delivery {
+        padding: 85px 0;
+    }
+
+    .fd-val-delivery-heading {
+        margin-bottom: 55px;
+    }
+
+    .fd-val-delivery-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 38px 20px;
+    }
+
+    .fd-val-delivery-step h3 {
+        font-size: 1.5rem;
+    }
+
+    .fd-val-delivery-note {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-top: 45px;
+        padding: 22px;
+    }
+
+
+    /* FINAL CTA */
+
+    .fd-val-final {
+        min-height: 620px;
+        padding: 85px 24px;
+    }
+
+    .fd-val-final-content h2 {
+        font-size: clamp(3.5rem, 13vw, 5rem);
+    }
+
+    .fd-val-final-signature {
+        margin-top: 65px;
+    }
+
+}
+
+
+/* =========================================================
+   14 — SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+    .fd-val-hero {
+        min-height: 680px;
+        height: 720px;
+    }
+
+    .fd-val-hero h1 {
+        font-size: 4.8rem;
+    }
+
+    .fd-val-hero-subtitle {
+        font-size: 1.55rem;
+    }
+
+    .fd-val-hero-bottom {
+        font-size: 0.43rem;
+        letter-spacing: 0.07em;
+    }
+
+    .fd-val-custom-specs {
+        flex-wrap: wrap;
+    }
+
+    .fd-val-delivery-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================================
+   15 — ACCESSIBILITY
+========================================================= */
+
+.fd-val-main a:focus-visible {
+
+    outline: 2px solid var(--val-red);
+
+    outline-offset: 5px;
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .fd-val-main *,
+    .fd-val-main *::before,
+    .fd-val-main *::after {
+
+        scroll-behavior: auto !important;
+
+        transition-duration: 0.01ms !important;
+
+        animation-duration: 0.01ms !important;
+
+    }
+
+}
+
+
+
+
+
+/* =========================================================
+   VALENTINE'S 2027 — OFFER CARDS
+   Image-free editorial layout
+========================================================= */
+
+.fd-val-offer-card {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
+
+.fd-val-card-image {
+    display: none !important;
+}
+
+.fd-val-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 34px 32px;
+}
+
+.fd-val-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 34px;
+}
+
+.fd-val-card-index {
+    position: static !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+    border: 1px solid rgba(135, 59, 70, 0.35);
+    border-radius: 50%;
+    color: var(--fd-rose, #873B46);
+    background: transparent !important;
+    font-family: var(--fd-font-display, Georgia, serif);
+    font-size: 21px;
+    line-height: 1;
+}
+
+.fd-val-card-kicker {
+    color: var(--fd-rose, #873B46);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    text-align: right;
+}
+
+.fd-val-card-title {
+    margin: 0 0 12px;
+    font-family: var(--fd-font-display, Georgia, serif);
+    font-size: clamp(30px, 3vw, 38px);
+    font-weight: 500;
+    line-height: 1.05;
+    color: var(--fd-green-dark, #332D2A);
+}
+
+.fd-val-card-description {
+    max-width: 330px;
+    margin: 0 0 30px;
+    color: #716966;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.fd-val-card-quantity {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 26px;
+}
+
+.fd-val-stem-quantity {
+    color: var(--fd-rose, #873B46);
+    font-family: var(--fd-font-display, Georgia, serif);
+    font-size: clamp(54px, 6vw, 68px);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+}
+
+.fd-val-stem-label {
+    color: #716966;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+}
+
+.fd-val-card-divider {
+    width: 100%;
+    height: 1px;
+    margin: 0 0 24px;
+    background: rgba(80, 60, 55, 0.15);
+}
+
+.fd-val-card-price {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 28px;
+}
+
+.fd-val-price-label {
+    color: #716966;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.fd-val-price-amount {
+    color: var(--fd-green-dark, #332D2A);
+    font-family: var(--fd-font-display, Georgia, serif);
+    font-size: 42px;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.fd-val-price-note {
+    color: #827975;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.fd-val-card-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    width: 100%;
+    margin-top: auto;
+    padding: 17px 20px;
+    border: 1px solid var(--fd-rose, #873B46);
+    background: var(--fd-rose, #873B46);
+    color: #fff !important;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-decoration: none !important;
+    text-transform: uppercase;
+    transition: background 0.25s ease, color 0.25s ease,
+                transform 0.25s ease;
+}
+
+.fd-val-card-link span {
+    font-size: 19px;
+    line-height: 1;
+    transition: transform 0.25s ease;
+}
+
+.fd-val-card-link:hover {
+    background: transparent;
+    color: var(--fd-rose, #873B46) !important;
+    transform: translateY(-2px);
+}
+
+.fd-val-card-link:hover span {
+    transform: translateX(4px);
+}
+
+/* Featured offer */
+
+.fd-val-offer-featured {
+    border-color: rgba(135, 59, 70, 0.55);
+}
+
+.fd-val-offer-featured .fd-val-card-index {
+    background: var(--fd-rose, #873B46) !important;
+    color: #fff;
+    border-color: var(--fd-rose, #873B46);
+}
+
+@media (max-width: 640px) {
+    .fd-val-card-content {
+        padding: 28px 24px;
+    }
+
+    .fd-val-card-top {
+        margin-bottom: 28px;
+    }
+
+    .fd-val-stem-quantity {
+        font-size: 58px;
+    }
+
+    .fd-val-price-amount {
+        font-size: 38px;
+    }
+}
+
+
+
+
+
+/* =========================================================
+   VALENTINE'S 2027 — EDITORIAL OFFER CARDS
+   Scoped card refinement
+========================================================= */
+
+.fd-val-offers .fd-val-offer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+    align-items: stretch;
+    width: 100%;
+    margin-top: 58px;
+}
+
+/* Card foundation */
+
+.fd-val-offers .fd-val-offer-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+    min-height: 550px;
+    padding: 38px 34px 32px;
+    overflow: hidden;
+
+    background: #FFFCF8;
+    border: 1px solid rgba(110, 72, 70, 0.20);
+    border-radius: 2px;
+
+    box-shadow: 0 8px 30px rgba(53, 35, 35, 0.035);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.fd-val-offers .fd-val-offer-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(135, 59, 70, 0.55);
+    box-shadow: 0 16px 38px rgba(53, 35, 35, 0.075);
+}
+
+/* Card number */
+
+.fd-val-offers .fd-val-offer-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 52px;
+    height: 52px;
+    margin-bottom: 30px;
+
+    border: 1px solid rgba(135, 59, 70, 0.35);
+    border-radius: 50%;
+
+    color: #873B46;
+    background: transparent;
+
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 27px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+/* Small editorial label */
+
+.fd-val-offers .fd-val-offer-label {
+    display: block;
+    margin-bottom: 13px;
+
+    color: #873B46;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+/* Offer title */
+
+.fd-val-offers .fd-val-offer-card h3 {
+    margin: 0 0 14px;
+
+    color: #34282B;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(32px, 3vw, 39px);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+}
+
+/* Description */
+
+.fd-val-offers .fd-val-offer-description {
+    max-width: 340px;
+    min-height: 66px;
+    margin: 0 0 28px;
+
+    color: #766D6A;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.85;
+}
+
+/* Stem quantity */
+
+.fd-val-offers .fd-val-offer-quantity {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin: 0 0 27px;
+}
+
+.fd-val-offers .fd-val-offer-quantity span {
+    color: #873B46;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(58px, 5vw, 70px);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -0.045em;
+}
+
+.fd-val-offers .fd-val-offer-quantity small {
+    color: #817673;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+}
+
+/* Divider */
+
+.fd-val-offers .fd-val-offer-separator {
+    width: 100%;
+    height: 1px;
+    margin: 0 0 25px;
+    background: rgba(110, 72, 70, 0.20);
+}
+
+/* Price */
+
+.fd-val-offers .fd-val-offer-price {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    margin: 0 0 28px;
+}
+
+.fd-val-offers .fd-val-offer-price > span {
+    color: #817673;
+    font-family: "Inter", sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    line-height: 1.5;
+}
+
+.fd-val-offers .fd-val-offer-price strong {
+    color: #34282B;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 43px;
+    font-weight: 600;
+    line-height: 1.05;
+}
+
+.fd-val-offers .fd-val-offer-price small {
+    color: #817673;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    line-height: 1.65;
+}
+
+/* Buy button */
+
+.fd-val-offers .fd-val-offer-card .fd-val-buy-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    width: 100%;
+    min-height: 56px;
+    margin-top: auto;
+    padding: 16px 19px;
+
+    background: #873B46;
+    border: 1px solid #873B46;
+    border-radius: 0;
+
+    color: #FFFFFF;
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.075em;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.fd-val-offers .fd-val-buy-button span {
+    font-size: 19px;
+    transition: transform 0.25s ease;
+}
+
+.fd-val-offers .fd-val-buy-button:hover {
+    background: transparent;
+    border-color: #873B46;
+    color: #873B46;
+}
+
+.fd-val-offers .fd-val-buy-button:hover span {
+    transform: translateX(5px);
+}
+
+/* Featured middle card */
+
+.fd-val-offers .fd-val-offer-featured {
+    background: #F8EFEB;
+    border: 1px solid rgba(135, 59, 70, 0.55);
+    box-shadow: 0 12px 35px rgba(135, 59, 70, 0.07);
+}
+
+.fd-val-offers .fd-val-offer-featured .fd-val-offer-number {
+    color: #FFFFFF;
+    background: #873B46;
+    border-color: #873B46;
+}
+
+/* Tablet */
+
+@media (max-width: 1000px) {
+    .fd-val-offers .fd-val-offer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .fd-val-offers .fd-val-offer-card {
+        min-height: 530px;
+        padding: 32px 27px 28px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+    .fd-val-offers .fd-val-offer-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-top: 36px;
+    }
+
+    .fd-val-offers .fd-val-offer-card {
+        min-height: 0;
+        padding: 30px 26px 26px;
+    }
+
+    .fd-val-offers .fd-val-offer-number {
+        margin-bottom: 24px;
+    }
+
+    .fd-val-offers .fd-val-offer-description {
+        min-height: 0;
+        margin-bottom: 25px;
+    }
+
+    .fd-val-offers .fd-val-offer-quantity span {
+        font-size: 64px;
+    }
+
+    .fd-val-offers .fd-val-offer-price strong {
+        font-size: 40px;
+    }
+}
+
+
+
+
+.fd-val-offers .fd-val-offer-grid {
+    gap: 32px;
+}
+
+.fd-val-offers .fd-val-offer-card {
+    min-height: 620px;
+    padding: 46px 38px 36px;
+}
+
+.fd-val-offers .fd-val-offer-card h3 {
+    font-size: 44px;
+}
+
+.fd-val-offers .fd-val-offer-description {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.fd-val-offers .fd-val-offer-quantity span {
+    font-size: 76px;
+}
+
+.fd-val-offers .fd-val-offer-price strong {
+    font-size: 50px;
+}
+
+.fd-val-offers .fd-val-buy-button {
+    min-height: 62px;
+}
+
+
+
+
+
+/* =====================================================
+   FARM DIRECT ROSES — VALENTINE SELECTION
+===================================================== */
+
+.valentine-selection {
+    background: #f4efe6;
+    padding: 100px 24px;
+    color: #1f3d2e;
+}
+
+.valentine-selection__container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+/* INTRO */
+
+.valentine-selection__intro {
+    max-width: 720px;
+    margin: 0 auto 58px;
+    text-align: center;
+}
+
+.valentine-selection__eyebrow,
+.valentine-selection__bottom-label {
+    display: inline-block;
+    color: #356b4c;
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+}
+
+.valentine-selection__intro h2 {
+    margin: 20px 0 18px;
+    color: #1f3d2e;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(42px, 5vw, 62px);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -1.2px;
+}
+
+.valentine-selection__intro h2 em {
+    display: block;
+    color: #9b5360;
+    font-weight: 500;
+}
+
+.valentine-selection__intro p {
+    max-width: 620px;
+    margin: 0 auto;
+    color: #696b63;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* CARDS GRID */
+
+.valentine-selection__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* INDIVIDUAL CARD */
+
+.valentine-choice {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    overflow: hidden;
+    background: #faf8f3;
+    border: 1px solid rgba(31, 61, 46, 0.09);
+    border-radius: 5px;
+    text-decoration: none;
+    color: inherit;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.valentine-choice:hover {
+    transform: translateY(-7px);
+    border-color: rgba(53, 107, 76, 0.25);
+    box-shadow: 0 18px 40px rgba(31, 61, 46, 0.10);
+}
+
+/* IMAGE AREA */
+
+.valentine-choice__image {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 255px;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+    isolation: isolate;
+}
+
+.valentine-choice__image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        180deg,
+        rgba(20, 25, 19, 0.22) 0%,
+        rgba(20, 25, 19, 0.03) 48%,
+        rgba(20, 25, 19, 0.38) 100%
+    );
+}
+
+
+
+/* =====================================================
+   VALENTINE'S SELECTION — CARD IMAGES
+   Easy image replacement from the images folder
+===================================================== */
+
+.valentine-choice__image--one {
+    background-image: url("/images/valentine-florists.webp");
+}
+
+.valentine-choice__image--two {
+    background-image: url("/images/valentine-events.webp");
+}
+
+.valentine-choice__image--three {
+    background-image: url("/images/valentine-custom.webp");
+}
+
+
+
+.valentine-choice__number {
+    color: #fff;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 35px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.valentine-choice__tag {
+    align-self: flex-start;
+    padding: 8px 10px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+    text-align: center;
+}
+
+/* CARD CONTENT */
+
+.valentine-choice__content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 27px 25px 28px;
+}
+
+.valentine-choice__content h3 {
+    margin: 0 0 12px;
+    color: #1f3d2e;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 1.15;
+}
+
+.valentine-choice__content p {
+    margin: 0 0 24px;
+    color: #707168;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+.valentine-choice__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    color: #356b4c;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.valentine-choice__link span {
+    font-size: 18px;
+    transition: transform 0.25s ease;
+}
+
+.valentine-choice:hover .valentine-choice__link span {
+    transform: translateX(5px);
+}
+
+/* BOTTOM CTA */
+
+.valentine-selection__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    margin-top: 55px;
+    padding: 38px 42px;
+    background: #1f3d2e;
+    border-radius: 5px;
+}
+
+.valentine-selection__bottom-copy {
+    max-width: 650px;
+}
+
+.valentine-selection__bottom-label {
+    color: #d9b5a9;
+    font-size: 10px;
+    letter-spacing: 1.8px;
+}
+
+.valentine-selection__bottom-copy h3 {
+    margin: 12px 0 9px;
+    color: #faf8f3;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 35px;
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.valentine-selection__bottom-copy p {
+    max-width: 570px;
+    margin: 0;
+    color: rgba(250, 248, 243, 0.76);
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.valentine-selection__button {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    min-height: 52px;
+    padding: 0 23px;
+    background: #f4efe6;
+    color: #1f3d2e;
+    border: 1px solid #f4efe6;
+    border-radius: 2px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.valentine-selection__button:hover {
+    background: transparent;
+    color: #faf8f3;
+}
+
+.valentine-selection__button span {
+    font-size: 18px;
+    transition: transform 0.25s ease;
+}
+
+.valentine-selection__button:hover span {
+    transform: translateX(4px);
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .valentine-selection {
+        padding: 80px 22px;
+    }
+
+    .valentine-selection__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .valentine-choice:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .valentine-choice:last-child .valentine-choice__image {
+        min-height: 230px;
+    }
+
+    .valentine-selection__bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 34px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .valentine-selection {
+        padding: 65px 17px;
+    }
+
+    .valentine-selection__intro {
+        margin-bottom: 35px;
+    }
+
+    .valentine-selection__intro h2 {
+        font-size: 43px;
+        line-height: 1.04;
+    }
+
+    .valentine-selection__intro p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .valentine-selection__grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .valentine-choice:last-child {
+        grid-column: auto;
+    }
+
+    .valentine-choice__image,
+    .valentine-choice:last-child .valentine-choice__image {
+        min-height: 230px;
+    }
+
+    .valentine-choice__content {
+        padding: 23px 21px 25px;
+    }
+
+    .valentine-choice__content h3 {
+        font-size: 27px;
+    }
+
+    .valentine-selection__bottom {
+        gap: 24px;
+        margin-top: 35px;
+        padding: 28px 22px;
+    }
+
+    .valentine-selection__bottom-copy h3 {
+        font-size: 31px;
+    }
+
+    .valentine-selection__button {
+        width: 100%;
+        min-height: 54px;
+    }
+}

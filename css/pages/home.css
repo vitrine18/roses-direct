@@ -1296,3 +1296,402 @@
     }
 
 }
+
+
+
+
+
+/* =========================================================
+   FARM DIRECT ROSES
+   HOMEPAGE — VALENTINE'S 2027 EDITORIAL SECTION
+========================================================= */
+
+.fd-home-valentines {
+    --val-burgundy: #873B46;
+    --val-deep: #39272A;
+    --val-muted: #817371;
+    --val-cream: #F8F3EE;
+    --val-line: rgba(135, 59, 70, 0.22);
+
+    position: relative;
+    width: 100%;
+    padding: 100px 24px 76px;
+    overflow: hidden;
+
+    background: var(--val-cream);
+    color: var(--val-deep);
+}
+
+.fd-home-val-inner {
+    display: grid;
+    grid-template-columns: 0.88fr 1.12fr;
+    align-items: center;
+    gap: 76px;
+
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+/* CONTENT */
+
+.fd-home-val-content {
+    position: relative;
+    z-index: 2;
+    max-width: 490px;
+    padding: 20px 0;
+}
+
+.fd-home-val-eyebrow {
+    display: block;
+    margin-bottom: 25px;
+
+    color: var(--val-burgundy);
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.19em;
+    text-transform: uppercase;
+}
+
+.fd-home-val-edition {
+    display: block;
+    margin-bottom: 14px;
+
+    color: var(--val-muted);
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+}
+
+.fd-home-val-content h2 {
+    margin: 0;
+
+    color: var(--val-deep);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(65px, 7vw, 100px);
+    font-weight: 400;
+    line-height: 0.83;
+    letter-spacing: -0.045em;
+}
+
+.fd-home-val-content h2 span {
+    display: block;
+    margin-top: 12px;
+
+    color: var(--val-burgundy);
+    font-style: italic;
+}
+
+.fd-home-val-divider {
+    width: 76px;
+    height: 1px;
+    margin: 34px 0 23px;
+
+    background: var(--val-burgundy);
+}
+
+.fd-home-val-subtitle {
+    margin: 0 0 20px;
+
+    color: var(--val-deep);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.fd-home-val-subtitle em {
+    display: block;
+    color: var(--val-burgundy);
+}
+
+.fd-home-val-description {
+    max-width: 430px;
+    margin: 0 0 30px;
+
+    color: #716765;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.95;
+}
+
+/* BUTTON */
+
+.fd-home-val-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    min-width: 245px;
+    min-height: 55px;
+    padding: 16px 21px;
+
+    background: var(--val-burgundy);
+    border: 1px solid var(--val-burgundy);
+
+    color: #FFFFFF;
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-decoration: none;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.fd-home-val-button span {
+    font-size: 19px;
+    transition: transform 0.3s ease;
+}
+
+.fd-home-val-button:hover {
+    background: transparent;
+    color: var(--val-burgundy);
+    transform: translateY(-2px);
+}
+
+.fd-home-val-button:hover span {
+    transform: translateX(5px);
+}
+
+/* SIGNATURE */
+
+.fd-home-val-signature {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 45px;
+
+    color: var(--val-muted);
+    font-family: "Inter", sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+}
+
+.fd-home-val-signature span + span {
+    padding-left: 15px;
+    border-left: 1px solid var(--val-line);
+}
+
+/* IMAGE */
+
+.fd-home-val-visual {
+    position: relative;
+    min-width: 0;
+    height: 570px;
+    overflow: hidden;
+    background: #E8D9D1;
+}
+
+.fd-home-val-visual img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: 82% center;
+
+    transition: transform 0.8s ease;
+}
+
+.fd-home-val-visual:hover img {
+    transform: scale(1.035);
+}
+
+.fd-home-val-image-caption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 17px 22px;
+
+    background: rgba(248, 243, 238, 0.91);
+    color: var(--val-burgundy);
+
+    font-family: "Inter", sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+}
+
+/* BOTTOM FEATURES */
+
+.fd-home-val-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    width: 100%;
+    max-width: 1240px;
+    margin: 70px auto 0;
+    padding-top: 29px;
+
+    border-top: 1px solid var(--val-line);
+}
+
+.fd-home-val-feature {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    padding: 8px 30px;
+}
+
+.fd-home-val-feature:first-child {
+    padding-left: 0;
+}
+
+.fd-home-val-feature + .fd-home-val-feature {
+    border-left: 1px solid var(--val-line);
+}
+
+.fd-home-val-feature-number {
+    color: var(--val-burgundy);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 27px;
+    font-weight: 400;
+}
+
+.fd-home-val-feature div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.fd-home-val-feature strong {
+    color: var(--val-deep);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.fd-home-val-feature div span {
+    color: var(--val-muted);
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+
+    .fd-home-valentines {
+        padding: 75px 25px 60px;
+    }
+
+    .fd-home-val-inner {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 38px;
+    }
+
+    .fd-home-val-visual {
+        height: 470px;
+    }
+
+    .fd-home-val-content h2 {
+        font-size: clamp(60px, 7vw, 78px);
+    }
+
+    .fd-home-val-feature {
+        padding: 8px 15px;
+        gap: 10px;
+    }
+
+    .fd-home-val-feature strong {
+        font-size: 17px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .fd-home-valentines {
+        padding: 65px 21px 48px;
+    }
+
+    .fd-home-val-inner {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .fd-home-val-content {
+        max-width: 100%;
+    }
+
+    .fd-home-val-eyebrow {
+        margin-bottom: 22px;
+        font-size: 9px;
+    }
+
+    .fd-home-val-content h2 {
+        font-size: clamp(68px, 16vw, 86px);
+    }
+
+    .fd-home-val-divider {
+        margin: 27px 0 20px;
+    }
+
+    .fd-home-val-subtitle {
+        font-size: 30px;
+    }
+
+    .fd-home-val-description {
+        font-size: 12px;
+    }
+
+    .fd-home-val-signature {
+        margin-top: 30px;
+    }
+
+    .fd-home-val-visual {
+        height: 390px;
+    }
+
+    .fd-home-val-visual img {
+        object-position: 78% center;
+    }
+
+    .fd-home-val-features {
+        grid-template-columns: 1fr;
+        gap: 0;
+        margin-top: 42px;
+        padding-top: 15px;
+    }
+
+    .fd-home-val-feature {
+        padding: 16px 0;
+    }
+
+    .fd-home-val-feature:first-child {
+        padding-left: 0;
+    }
+
+    .fd-home-val-feature + .fd-home-val-feature {
+        border-left: 0;
+        border-top: 1px solid var(--val-line);
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .fd-home-val-button,
+    .fd-home-val-button span,
+    .fd-home-val-visual img {
+        transition: none;
+    }
+}

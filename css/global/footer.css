@@ -676,6 +676,22 @@
     }
 
 
+
+/* TEMPORARY TEST — ALBA FOOTER LOGO */
+
+@media (min-width: 701px) {
+
+    body.standard-product-page .fd-footer-logo img {
+        height: 50px !important;
+        width: auto !important;
+        max-width: 200px !important;
+        object-fit: contain !important;
+        outline: 3px solid red !important;
+    }
+
+}
+
+
     /* -----------------------------------------------------
        EYEBROW
        ----------------------------------------------------- */

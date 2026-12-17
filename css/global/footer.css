@@ -163,7 +163,7 @@
     width: auto;
 
     height:
-        175px;
+        125px;
 
     max-width: 100%;
 
@@ -682,7 +682,7 @@
 @media (min-width: 701px) {
 
     body.standard-product-page .fd-footer-logo img {
-        height: 50px !important;
+        height: 90px !important;
         width: auto !important;
         max-width: 200px !important;
         object-fit: contain !important;

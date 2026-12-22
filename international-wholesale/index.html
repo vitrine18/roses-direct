@@ -18,7 +18,7 @@
 
   <link
     rel="canonical"
-    href="https://farmdirect-roses.com/international-wholesale-inquiry/"
+    href="https://farmdirect-roses.com/international-wholesale/"
   >
 
   <!-- ================= OPEN GRAPH ================= -->
@@ -40,7 +40,7 @@
 
   <meta
     property="og:url"
-    content="https://farmdirect-roses.com/international-wholesale-inquiry/"
+    content="https://farmdirect-roses.com/international-wholesale/"
   >
 
   <meta
@@ -102,10 +102,10 @@
 
       {
         "@type": "ContactPage",
-        "@id": "https://farmdirect-roses.com/international-wholesale-inquiry/#contact",
+        "@id": "https://farmdirect-roses.com/international-wholesale/#contact",
         "name": "International Rose Sourcing",
         "description": "International inquiry page for businesses interested in sourcing Ecuadorian roses and coordinating international flower logistics.",
-        "url": "https://farmdirect-roses.com/international-wholesale-inquiry/",
+        "url": "https://farmdirect-roses.com/international-wholesale/",
         "isPartOf": {
           "@type": "WebSite",
           "name": "Farm Direct Roses",
@@ -128,7 +128,7 @@
             "@type": "ListItem",
             "position": 2,
             "name": "International Rose Sourcing",
-            "item": "https://farmdirect-roses.com/international-wholesale-inquiry/"
+            "item": "https://farmdirect-roses.com/international-wholesale/"
           }
 
         ]
@@ -369,12 +369,42 @@
 
       <div class="fd-container fd-container-form">
 
-        <form
+       <form
           action="https://formspree.io/f/mqeaooek"
           method="POST"
           class="fd-international-form"
         >
 
+        <!-- REDIRECT TO CONFIRMATION PAGE -->
+          <input
+            type="hidden"
+            name="_redirect"
+            value="https://farmdirect-roses.com/thanks/"
+          >
+
+          <!-- EMAIL SUBJECT -->
+          <input
+            type="hidden"
+            name="_subject"
+            value="New International Rose Inquiry — Farm Direct Roses"
+          >
+
+          <!-- INQUIRY SOURCE -->
+          <input
+            type="hidden"
+            name="inquiry_source"
+            value="International Rose Sourcing"
+          >
+
+          <!-- HONEYPOT SPAM PROTECTION -->
+          <input
+            type="text"
+            name="_gotcha"
+            tabindex="-1"
+            autocomplete="off"
+            aria-hidden="true"
+            class="fd-honeypot"
+          >
 
           <!-- =================================================
                BUSINESS

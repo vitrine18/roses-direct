@@ -3,8 +3,54 @@
 
 <head>
 
+<!--
+============================================================
+01. CONFIGURACIÓN BÁSICA DEL DOCUMENTO
+============================================================
+
+CHARSET:
+Define la codificación de caracteres del documento.
+UTF-8 permite mostrar correctamente acentos, caracteres
+especiales y diferentes idiomas.
+
+VIEWPORT:
+Permite que la página se adapte correctamente a teléfonos,
+tablets y computadoras.
+
+Estas dos etiquetas deben estar en todas las páginas HTML.
+============================================================
+-->
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!--
+============================================================
+02. SEO PRINCIPAL — SEARCH ENGINE OPTIMIZATION
+============================================================
+
+TITLE:
+Es el título principal de la página para los buscadores.
+Debe ser único, descriptivo y representar el contenido.
+
+META DESCRIPTION:
+Es un resumen del artículo que puede aparecer debajo
+del título en los resultados de búsqueda.
+
+ROBOTS:
+INDEX = permite que la página pueda aparecer en Google.
+FOLLOW = permite seguir los enlaces de la página.
+
+CANONICAL:
+Indica a Google cuál es la dirección oficial y preferida
+de esta página.
+
+IMPORTANTE:
+Cada artículo debe tener su propio TITLE, DESCRIPTION
+y CANONICAL. No debemos copiar los mismos valores
+en todos los artículos.
+============================================================
+-->
 
 <title>Why Ecuador Is Famous for Premium Roses | Farm Direct Journal</title>
 
@@ -16,19 +62,156 @@
 <meta name="robots" content="index, follow">
 
 <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap"
+    rel="canonical"
+    href="https://farmdirect-roses.com/blog/why-ecuador-is-famous-for-premium-roses/"
+
+>
+
+<!--
+============================================================
+03. FAVICON — IDENTIDAD VISUAL DEL SITIO WEB
+============================================================
+
+FAVICON:
+Es el pequeño icono que identifica Farm Direct Roses
+en la pestaña del navegador.
+
+No es un factor directo de posicionamiento SEO,
+pero ayuda a reconocer nuestra marca.
+
+La ruta debe apuntar al archivo real del favicon.
+============================================================
+-->
+
+<link
+    rel="icon"
+    href="/farm-direct-roses-favicon.svg"
+    type="image/svg+xml"
+>
+
+<!--
+============================================================
+04. OPEN GRAPH — VISTA PREVIA AL COMPARTIR
+============================================================
+
+OPEN GRAPH:
+Controla cómo se presenta nuestro artículo cuando alguien
+comparte su URL en plataformas compatibles, como Facebook
+y LinkedIn.
+
+OG:TYPE:
+Identifica el contenido como un artículo.
+
+OG:TITLE:
+Título que aparecerá en la vista previa.
+
+OG:DESCRIPTION:
+Resumen que aparecerá al compartir.
+
+OG:URL:
+Dirección oficial del artículo.
+
+OG:IMAGE:
+Imagen principal que queremos mostrar al compartir.
+
+IMPORTANTE:
+La imagen debe utilizar una URL absoluta HTTPS.
+============================================================
+-->
+
+<!-- Agregar la misma imagen principal de Open Graph -->
+<!--
+<meta
+    name="twitter:image"
+    content="https://farmdirect-roses.com/assets/images/nombre-imagen.jpg"
+>
+-->
+
+<meta property="og:type" content="article">
+
+<meta
+    property="og:title"
+    content="Why Ecuador Is Famous for Premium Roses | Farm Direct Journal"
+>
+
+<meta
+    property="og:description"
+    content="Ecuador remains an important source of premium roses used in weddings, floral events, and professional floral design around the world."
+>
+
+<meta
+    property="og:url"
+    content="https://farmdirect-roses.com/blog/why-ecuador-is-famous-for-premium-roses/"
+>
+
+<!--
+============================================================
+06. GOOGLE FONTS — TIPOGRAFÍAS DEL DISEÑO
+============================================================
+
+PRECONNECT:
+Prepara anticipadamente la conexión con los servidores
+de Google Fonts.
+
+GOOGLE FONTS:
+Carga las tipografías utilizadas en nuestro diseño.
+
+OUTFIT:
+Tipografía moderna para elementos generales.
+
+CORMORANT GARAMOND:
+Tipografía editorial y elegante.
+
+INTER:
+Tipografía complementaria para textos.
+
+Cargar solamente las fuentes que realmente utiliza la página.
+============================================================
+-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet"
 >
 
-<link rel="icon" href="/favicon.png" type="image/png">
+<!--
+============================================================
+07. CSS STYLESHEETS — DISEÑO Y PRESENTACIÓN VISUAL
+============================================================
+
+OUTPUT.CSS:
+Archivo CSS compilado de Tailwind.
+
+GLOBAL.CSS:
+Estilos globales compartidos.
+
+STYLES.CSS:
+Estilos generales del proyecto.
+
+HEADER.CSS:
+Diseño del encabezado y navegación.
+
+FOOTER.CSS:
+Diseño del pie de página.
+
+IMPORTANTE:
+Todas las rutas deben corresponder a archivos existentes.
+============================================================
+-->
 
 <link rel="stylesheet" href="/dist/output.css" />
 <link rel="stylesheet" href="/css/global/global.css" />
 <link rel="stylesheet" href="/css/styles.css" />
 <link rel="stylesheet" href="/css/global/header.css" />
 <link rel="stylesheet" href="/css/global/footer.css" />
-<link rel="stylesheet" href="/blog/why-ecuador-is-famous-for-premium-roses" />
-
 
 </head>
 

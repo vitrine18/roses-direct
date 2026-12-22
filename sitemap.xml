@@ -1,81 +1,308 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <!-- HOME -->
+  <!-- =====================================================
+       HOME
+       ===================================================== -->
   <url>
     <loc>https://farmdirect-roses.com/</loc>
-    <priority>1.00</priority>
   </url>
 
-  <!-- CORE PAGES -->
+  <!-- =====================================================
+       CORE PAGES
+       ===================================================== -->
+
+
+    <url>
+        <loc>https://farmdirect-roses.com/about/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/why-farm-direct/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/products/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/logistics/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/order-process/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/first-time-buyer/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/delivery-timeline/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/import-documentation/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/faq/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/catalog/</loc>
+    </url>
+
+
+
+  <!-- =====================================================
+                     PRODUCT PAGES
+       ===================================================== -->
+
+  <!-- =====================================================
+       STANDARD ROSES
+       ===================================================== -->
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/freedom/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/catalog/roses/alba/</loc>
+    </url>
+
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/amsterdam/</loc>
+    </url>
+
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/aubade/</loc>
+    </url>
+
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/blizzard/</loc>
+    </url>
+
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/breathless/</loc>
+    </url>
+
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/brighton/</loc>
+    </url>
+
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/engagement/</loc>
+    </url>
+
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/escimo/</loc>
+    </url>
+
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/esperance/</loc>
+    </url>
+
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/explorer/</loc>
+    </url>
+
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/frutteto/</loc>
+    </url>
+
+    <url>
+      <loc>https://farmdirect-roses.com/catalog/roses/full-monty/</loc>
+    </url>
+
+    <url>
+    <loc>https://farmdirect-roses.com/catalog/roses/green-tea/</loc>
+    </url>
+
+    <url>
+    <loc>https://farmdirect-roses.com/catalog/roses/hermosa/</loc>
+    </url>
+
+
+  <!-- =====================================================
+       GARDEN ROSES
+       ===================================================== -->
   <url>
-    <loc>https://farmdirect-roses.com/products/</loc>
-    <priority>0.90</priority>
+    <loc>https://farmdirect-roses.com/catalog/garden-roses/country-home/</loc>
   </url>
 
   <url>
-    <loc>https://farmdirect-roses.com/catalog/</loc>
-    <priority>0.90</priority>
+    <loc>https://farmdirect-roses.com/catalog/garden-roses/free-spirit/</loc>
   </url>
 
   <url>
-    <loc>https://farmdirect-roses.com/contact/</loc>
-    <priority>0.80</priority>
-  </url>
-
-  <!-- CATALOG SECTIONS -->
-  <url>
-    <loc>https://farmdirect-roses.com/catalog/#standard-roses</loc>
-    <priority>0.80</priority>
+    <loc>https://farmdirect-roses.com/catalog/garden-roses/phoenix/</loc>
   </url>
 
   <url>
-    <loc>https://farmdirect-roses.com/catalog/#garden-roses</loc>
-    <priority>0.80</priority>
+    <loc>https://farmdirect-roses.com/catalog/garden-roses/pink-ohara/</loc>
   </url>
 
   <url>
-    <loc>https://farmdirect-roses.com/catalog/#spray-roses</loc>
-    <priority>0.80</priority>
+    <loc>https://farmdirect-roses.com/catalog/garden-roses/shimmer/</loc>
   </url>
 
   <url>
-    <loc>https://farmdirect-roses.com/catalog/#tinted-roses</loc>
-    <priority>0.80</priority>
+    <loc>https://farmdirect-roses.com/catalog/garden-roses/white-ohara/</loc>
   </url>
 
-  <!-- STANDARD ROSES VARIETIES -->
+
+  <!-- =====================================================
+       SPRAY ROSES
+       ===================================================== -->
   <url>
-    <loc>https://farmdirect-roses.com/catalog/roses/freedom/</loc>
-    <priority>0.70</priority>
+    <loc>https://farmdirect-roses.com/catalog/spray-roses/blue-moon/</loc>
   </url>
 
+   <url>
+    <loc>https://farmdirect-roses.com/catalog/spray-roses/hot-desire/</loc>
+  </url>
+
+   <url>
+      <loc>https://farmdirect-roses.com/catalog/spray-roses/pink-mayolika/</loc>
+  </url>
+
+   <url>
+     <loc>https://farmdirect-roses.com/catalog/spray-roses/silver-mikado/</loc>
+  </url>
+
+   <url>
+      <loc>https://farmdirect-roses.com/catalog/spray-roses/simba/</loc>
+  </url>
+
+   <url>
+      <loc>https://farmdirect-roses.com/catalog/spray-roses/white-mayolika/</loc>
+  </url>
+
+
+  <!-- =====================================================
+       TINTED ROSES
+       ===================================================== -->
   <url>
-    <loc>https://farmdirect-roses.com/catalog/roses/vendela/</loc>
-    <priority>0.70</priority>
+    <loc>https://farmdirect-roses.com/catalog/tinted-roses/4th-of-july/</loc>
   </url>
 
-  <url>
-    <loc>https://farmdirect-roses.com/catalog/roses/be-sweet/</loc>
-    <priority>0.70</priority>
-  </url>
-
-  <!-- GARDEN ROSES -->
-  <url>
-    <loc>https://farmdirect-roses.com/catalog/garden-roses/juliet/</loc>
-    <priority>0.70</priority>
-  </url>
-
-  <!-- SPRAY ROSES -->
-  <url>
-    <loc>https://farmdirect-roses.com/catalog/spray-roses/bombastic/</loc>
-    <priority>0.70</priority>
-  </url>
-
-  <!-- TINTED ROSES -->
   <url>
     <loc>https://farmdirect-roses.com/catalog/tinted-roses/black/</loc>
-    <priority>0.70</priority>
   </url>
+
+  <url>
+    <loc>https://farmdirect-roses.com/catalog/tinted-roses/fantasy/</loc>
+  </url>
+
+   <url>
+      <loc>https://farmdirect-roses.com/catalog/tinted-roses/halloween-pumpkin/</loc>
+  </url>
+
+   <url>
+      <loc>https://farmdirect-roses.com/catalog/tinted-roses/halloween-witch/</loc>
+  </url>
+
+
+<!-- =====================================================
+                BUYING & SHIPPING INFORMATION
+       ===================================================== -->
+
+
+    <url>
+        <loc>https://farmdirect-roses.com/order-process/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/import-documentation/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/delivery-timeline/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/faq/</loc>
+    </url>
+
+
+
+    <!-- =====================================================
+                          CONTACT & LEAD GENERATION
+       ===================================================== -->
+
+    <url>
+      <loc>https://farmdirect-roses.com/contact/</loc>
+
+    </url>
+
+
+    <!-- =====================================================
+     JOURNAL ARTICLE
+
+     ===================================================== -->
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/best-flowers-for-wedding-centerpieces/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/best-wholesale-roses-for-wedding-florists/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/dhl-shipping-roses/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/farm-direct-wedding-roses/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/garden-roses-vs-standard-roses-for-weddings/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/how-florists-reduce-flower-waste/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/how-freshness-impacts-floral-desings/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/how-many-roses-do-you-need-for-a-wedding/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/how-to-choose-roses-for-wedding-events/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/how-to-import-ecuadorian-roses/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/how-to-keep-roses-fresh-longer/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/top-ecuadorian-rose-colors-for-weddings-2026/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/why-ecuador-is-famous-for-premium-roses/</loc>
+    </url>
+
+    <url>
+        <loc>https://farmdirect-roses.com/blog/why-long-stem-roses-matter-for-floral-design/</loc>
+    </url>
+
+
+
+    <!-- Add individual published articles here -->
+
+
+    <!-- Add eligible commercial form pages here -->
 
 </urlset>
